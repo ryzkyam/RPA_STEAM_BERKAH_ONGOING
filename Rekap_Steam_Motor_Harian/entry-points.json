@@ -1,0 +1,15 @@
+{
+  "$schema": "https://cloud.uipath.com/draft/2024-12/entry-point",
+  "entryPoints": [
+    {
+      "filePath": "Main.xaml",
+      "uniqueId": "03683f8f-37ab-49cf-ba44-8ae279f48292",
+      "type": "process"
+    },
+    {
+      "filePath": "Rekap_Steam_V2_Closing.xaml",
+      "uniqueId": "9d5a4a82-5d19-4b80-82f8-c5a7671a007f",
+      "type": "process"
+    }
+  ]
+}

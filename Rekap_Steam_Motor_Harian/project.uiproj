@@ -1,0 +1,6 @@
+{
+  "Name": "Rekap_Steam_Motor_Harian",
+  "ProjectType": "Process",
+  "Description": "Blank Process",
+  "MainFile": "Rekap_Steam_V2_Closing.xaml"
+}
